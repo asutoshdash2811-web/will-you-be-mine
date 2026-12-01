@@ -11,24 +11,24 @@ export const STAGE_LIST = [
 ];
 
 export const BACKGROUND_SONG = {
-  src: "/assets/audio/our-song.mp3",
+  src: `${import.meta.env.BASE_URL}assets/audio/our song.mp3`,
   title: "Our Song ❤️",
 };
 
 export const PUZZLE_PHOTO = {
-  src: "/assets/puzzle/puzzle-photo.jpg",
+  src: `${import.meta.env.BASE_URL}assets/puzzle/puzzle-photo.jpg`,
   alt: "Our sweet puzzle memory",
 };
 
 export const PROPOSAL_PHOTO = {
-  src: "/assets/proposal/proposal-photo.jpg",
+  src: `${import.meta.env.BASE_URL}assets/proposal/proposal-photo.jpg`,
   alt: "Us together in matching hoodies",
 };
 
 export const MEMORIES_PHOTOS = [
   {
     id: 1,
-    src: "/assets/memories/memory-01.jpg",
+    src: `${import.meta.env.BASE_URL}assets/memories/memory-01.jpg`,
     caption: "The beginning of something beautiful ❤️",
     tilt: "-2deg",
     tape: "pink",
@@ -36,7 +36,7 @@ export const MEMORIES_PHOTOS = [
   },
   {
     id: 2,
-    src: "/assets/memories/memory-02.jpg",
+    src: `${import.meta.env.BASE_URL}assets/memories/memory-02.jpg`,
     caption: "Holding your hand feels like home.",
     tilt: "1.8deg",
     tape: "lavender",
@@ -44,7 +44,7 @@ export const MEMORIES_PHOTOS = [
   },
   {
     id: 3,
-    src: "/assets/memories/memory-03.jpg",
+    src: `${import.meta.env.BASE_URL}assets/memories/memory-03.jpg`,
     caption: "Wrapped in your smile, nothing else matters ✨",
     tilt: "-1.5deg",
     tape: "cream",
@@ -52,7 +52,7 @@ export const MEMORIES_PHOTOS = [
   },
   {
     id: 4,
-    src: "/assets/memories/memory-04.jpg",
+    src: `${import.meta.env.BASE_URL}assets/memories/memory-04.jpg`,
     caption: "One of my favourite memories with you.",
     tilt: "2.2deg",
     tape: "pink",
@@ -60,7 +60,7 @@ export const MEMORIES_PHOTOS = [
   },
   {
     id: 5,
-    src: "/assets/memories/memory-05.jpg",
+    src: `${import.meta.env.BASE_URL}assets/memories/memory-05.jpg`,
     caption: "Right here in your arms is my favourite place.",
     tilt: "-1.8deg",
     tape: "lavender",
@@ -68,7 +68,7 @@ export const MEMORIES_PHOTOS = [
   },
   {
     id: 6,
-    src: "/assets/memories/memory-06.jpg",
+    src: `${import.meta.env.BASE_URL}assets/memories/memory-06.jpg`,
     caption: "Every moment with you is special. 🖤",
     tilt: "1.6deg",
     tape: "cream",
@@ -76,7 +76,7 @@ export const MEMORIES_PHOTOS = [
   },
   {
     id: 7,
-    src: "/assets/memories/memory-07.jpg",
+    src: `${import.meta.env.BASE_URL}assets/memories/memory-07.jpg`,
     caption: "Two hearts glowing a little brighter together 💕",
     tilt: "-2.1deg",
     tape: "pink",
@@ -84,7 +84,7 @@ export const MEMORIES_PHOTOS = [
   },
   {
     id: 8,
-    src: "/assets/memories/memory-08.jpg",
+    src: `${import.meta.env.BASE_URL}assets/memories/memory-08.jpg`,
     caption: "That look and laugh I fall in love with every day.",
     tilt: "1.9deg",
     tape: "lavender",
@@ -92,7 +92,7 @@ export const MEMORIES_PHOTOS = [
   },
   {
     id: 9,
-    src: "/assets/memories/memory-09.jpg",
+    src: `${import.meta.env.BASE_URL}assets/memories/memory-09.jpg`,
     caption: "Never letting go of this hand. ❤️",
     tilt: "-1.4deg",
     tape: "cream",
@@ -100,7 +100,7 @@ export const MEMORIES_PHOTOS = [
   },
   {
     id: 10,
-    src: "/assets/memories/memory-10.jpg",
+    src: `${import.meta.env.BASE_URL}assets/memories/memory-10.jpg`,
     caption: "I wish I could relive this moment forever.",
     tilt: "2deg",
     tape: "pink",
@@ -108,7 +108,7 @@ export const MEMORIES_PHOTOS = [
   },
   {
     id: 11,
-    src: "/assets/memories/memory-11.jpg",
+    src: `${import.meta.env.BASE_URL}assets/memories/memory-11.jpg`,
     caption: "Side by side through every crowd and every season.",
     tilt: "-1.6deg",
     tape: "lavender",
@@ -116,7 +116,7 @@ export const MEMORIES_PHOTOS = [
   },
   {
     id: 12,
-    src: "/assets/memories/memory-12.jpg",
+    src: `${import.meta.env.BASE_URL}assets/memories/memory-12.jpg`,
     caption: "And I want a million more memories with you. ❤️",
     tilt: "1.5deg",
     tape: "pink",
