@@ -11,7 +11,7 @@ export const STAGE_LIST = [
 ];
 
 export const BACKGROUND_SONG = {
-  src: `${import.meta.env.BASE_URL}assets/audio/our song.mp3`,
+  src: `${import.meta.env.BASE_URL}assets/audio/our-song.mp3`,
   title: "Our Song ❤️",
 };
 
